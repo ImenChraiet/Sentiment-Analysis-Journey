@@ -163,4 +163,4 @@ In later versions, we plan to explore:
 ---
 
 ## Author
-**Imen Chraiet - CS Research Master Class Student**  
+**Imen Chraiet - Research Master Class Student**  
